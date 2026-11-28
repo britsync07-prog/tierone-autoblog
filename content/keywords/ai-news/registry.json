@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-27T16:04:16.550Z",
+  "updatedAt": "2026-11-28T14:59:41.753Z",
   "keywords": [
     {
       "id": "anthropic-claude-3-7-sonnet",
@@ -436,6 +436,25 @@
       "qa": {
         "passedAt": "2026-11-27T16:04:16.550Z",
         "informationGainScore": 1498,
+        "claimsChecked": 1
+      }
+    },
+    {
+      "id": "michael-nielsen-removes-neural-networks",
+      "keyword": "Michael Nielsen took down his book on neural nets",
+      "silo": "ai-news",
+      "stage": "published",
+      "createdAt": "2026-11-28T14:59:41.753Z",
+      "updatedAt": "2026-11-28T14:59:41.753Z",
+      "publishedAt": "2026-11-28T14:59:41.753Z",
+      "draft": {
+        "slug": "michael-nielsen-removes-neural-networks-book-debate",
+        "attempts": 1,
+        "landedAt": "2026-11-28T14:59:41.753Z"
+      },
+      "qa": {
+        "passedAt": "2026-11-28T14:59:41.753Z",
+        "informationGainScore": 939,
         "claimsChecked": 1
       }
     }

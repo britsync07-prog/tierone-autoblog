@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-27T16:04:38.820Z",
+  "updatedAt": "2026-11-28T15:00:04.957Z",
   "events": [
+    {
+      "id": "411e8c8ccbe332ed",
+      "title": "Michael Nielsen took down his book on neural nets",
+      "normalizedTitle": "michael nielsen took down his book neural nets",
+      "sourceUrl": "https://neuralnetworksanddeeplearning.com/",
+      "canonicalDomain": "neuralnetworksanddeeplearning.com",
+      "publishedDate": "2026-11-27T19:31:01.000Z",
+      "coveredAt": "2026-11-28T14:59:41.753Z",
+      "postSlug": "michael-nielsen-removes-neural-networks-book-debate",
+      "keywords": []
+    },
     {
       "id": "aebfbe56731bd98a",
       "title": "AI made self-hosting fun again",
