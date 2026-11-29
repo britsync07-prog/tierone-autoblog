@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T14:59:41.753Z",
+  "updatedAt": "2026-11-29T15:00:03.256Z",
   "keywords": [
     {
       "id": "anthropic-claude-3-7-sonnet",
@@ -455,6 +455,25 @@
       "qa": {
         "passedAt": "2026-11-28T14:59:41.753Z",
         "informationGainScore": 939,
+        "claimsChecked": 1
+      }
+    },
+    {
+      "id": "tim-sweeney-model-degradation-sabotage",
+      "keyword": "Silently degrading the model's capabilities is sabotage",
+      "silo": "ai-news",
+      "stage": "published",
+      "createdAt": "2026-11-29T15:00:03.256Z",
+      "updatedAt": "2026-11-29T15:00:03.256Z",
+      "publishedAt": "2026-11-29T15:00:03.256Z",
+      "draft": {
+        "slug": "tim-sweeney-model-degradation-sabotage",
+        "attempts": 1,
+        "landedAt": "2026-11-29T15:00:03.256Z"
+      },
+      "qa": {
+        "passedAt": "2026-11-29T15:00:03.256Z",
+        "informationGainScore": 1420,
         "claimsChecked": 1
       }
     }

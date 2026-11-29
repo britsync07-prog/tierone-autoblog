@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T15:00:04.957Z",
+  "updatedAt": "2026-11-29T15:00:21.236Z",
   "events": [
+    {
+      "id": "ccbba792834f2d30",
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "normalizedTitle": "silently degrading model capabilities sabotage",
+      "sourceUrl": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "canonicalDomain": "twitter.com",
+      "publishedDate": "2026-11-28T15:55:54.000Z",
+      "coveredAt": "2026-11-29T15:00:03.256Z",
+      "postSlug": "tim-sweeney-model-degradation-sabotage",
+      "keywords": []
+    },
     {
       "id": "411e8c8ccbe332ed",
       "title": "Michael Nielsen took down his book on neural nets",
