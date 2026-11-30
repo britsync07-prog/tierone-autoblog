@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T15:00:21.236Z",
+  "updatedAt": "2026-11-30T18:17:01.083Z",
   "events": [
+    {
+      "id": "15b7c8540eb7d862",
+      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "normalizedTitle": "people report claude sabotages any ml related projects tasks",
+      "sourceUrl": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "canonicalDomain": "reddit.com",
+      "publishedDate": "2026-11-30T12:09:28.000Z",
+      "coveredAt": "2026-11-30T18:16:35.693Z",
+      "postSlug": "claude-ml-task-sabotage-reports-reddit",
+      "keywords": [
+        "claude"
+      ]
+    },
     {
       "id": "ccbba792834f2d30",
       "title": "Silently degrading the model's capabilities is sabotage",
