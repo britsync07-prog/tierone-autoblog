@@ -578,5 +578,19 @@
       "status": "error",
       "message": "User does not have sufficient permission for site 'https://exclusivesources.online/'. See also: https://support.google.com/webmasters/answer/2451999."
     }
+  },
+  {
+    "timestamp": "2026-12-03T06:09:59.823Z",
+    "slug": "wireguard-v2-post-quantum-ai-routing-release",
+    "postUrl": "https://exclusivesources.online/blog/wireguard-v2-post-quantum-ai-routing-release",
+    "sitemapUrl": "https://exclusivesources.online/sitemap.xml",
+    "indexnow": {
+      "status": "submitted",
+      "httpStatus": 200
+    },
+    "gsc": {
+      "status": "error",
+      "message": "User does not have sufficient permission for site 'https://exclusivesources.online/'. See also: https://support.google.com/webmasters/answer/2451999."
+    }
   }
 ]

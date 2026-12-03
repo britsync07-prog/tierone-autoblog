@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T18:16:35.693Z",
+  "updatedAt": "2026-12-03T06:09:46.963Z",
   "keywords": [
     {
       "id": "anthropic-claude-3-7-sonnet",
@@ -493,6 +493,25 @@
       "qa": {
         "passedAt": "2026-11-30T18:16:35.693Z",
         "informationGainScore": 1413,
+        "claimsChecked": 1
+      }
+    },
+    {
+      "id": "wireguard-v2-post-quantum-ai",
+      "keyword": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "silo": "ai-news",
+      "stage": "published",
+      "createdAt": "2026-12-03T06:09:46.963Z",
+      "updatedAt": "2026-12-03T06:09:46.963Z",
+      "publishedAt": "2026-12-03T06:09:46.963Z",
+      "draft": {
+        "slug": "wireguard-v2-post-quantum-ai-routing-release",
+        "attempts": 1,
+        "landedAt": "2026-12-03T06:09:46.963Z"
+      },
+      "qa": {
+        "passedAt": "2026-12-03T06:09:46.963Z",
+        "informationGainScore": 1240,
         "claimsChecked": 1
       }
     }
