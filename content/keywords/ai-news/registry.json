@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T06:09:46.963Z",
+  "updatedAt": "2026-12-04T14:16:54.394Z",
   "keywords": [
     {
       "id": "anthropic-claude-3-7-sonnet",
@@ -512,6 +512,25 @@
       "qa": {
         "passedAt": "2026-12-03T06:09:46.963Z",
         "informationGainScore": 1240,
+        "claimsChecked": 1
+      }
+    },
+    {
+      "id": "former-google-engineer-leaves-big",
+      "keyword": "I quit big tech to build with AI",
+      "silo": "ai-news",
+      "stage": "published",
+      "createdAt": "2026-12-04T14:16:54.394Z",
+      "updatedAt": "2026-12-04T14:16:54.394Z",
+      "publishedAt": "2026-12-04T14:16:54.394Z",
+      "draft": {
+        "slug": "former-google-engineer-leaves-big-tech-build-ai-studio",
+        "attempts": 1,
+        "landedAt": "2026-12-04T14:16:54.394Z"
+      },
+      "qa": {
+        "passedAt": "2026-12-04T14:16:54.394Z",
+        "informationGainScore": 1494,
         "claimsChecked": 1
       }
     }

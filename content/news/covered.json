@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T06:09:59.141Z",
+  "updatedAt": "2026-12-04T14:17:04.566Z",
   "events": [
+    {
+      "id": "7e2258c27f963b23",
+      "title": "I quit big tech to build with AI",
+      "normalizedTitle": "quit big tech build ai",
+      "sourceUrl": "https://drawsolve.com/blog/building-with-ai",
+      "canonicalDomain": "drawsolve.com",
+      "publishedDate": "2026-12-04T00:55:48.000Z",
+      "coveredAt": "2026-12-04T14:16:54.394Z",
+      "postSlug": "former-google-engineer-leaves-big-tech-build-ai-studio",
+      "keywords": []
+    },
     {
       "id": "e7398d2446d88f07",
       "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
