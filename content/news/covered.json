@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T14:17:04.566Z",
+  "updatedAt": "2026-12-05T15:10:48.802Z",
   "events": [
+    {
+      "id": "98356b0beb3c783e",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "normalizedTitle": "did ai rediscover cryptographic attack nsa had known since 2015",
+      "sourceUrl": "https://an.dywa.ng/ecc.html",
+      "canonicalDomain": "an.dywa.ng",
+      "publishedDate": "2026-12-04T16:00:11.000Z",
+      "coveredAt": "2026-12-05T15:10:36.565Z",
+      "postSlug": "ai-rediscovered-nsa-elliptic-curve-attack-2015",
+      "keywords": []
+    },
     {
       "id": "7e2258c27f963b23",
       "title": "I quit big tech to build with AI",

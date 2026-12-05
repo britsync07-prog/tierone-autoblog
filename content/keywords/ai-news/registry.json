@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T14:16:54.394Z",
+  "updatedAt": "2026-12-05T15:10:36.565Z",
   "keywords": [
     {
       "id": "anthropic-claude-3-7-sonnet",
@@ -531,6 +531,25 @@
       "qa": {
         "passedAt": "2026-12-04T14:16:54.394Z",
         "informationGainScore": 1494,
+        "claimsChecked": 1
+      }
+    },
+    {
+      "id": "ai-rediscovered-nsa-elliptic-curve",
+      "keyword": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "silo": "ai-news",
+      "stage": "published",
+      "createdAt": "2026-12-05T15:10:36.565Z",
+      "updatedAt": "2026-12-05T15:10:36.565Z",
+      "publishedAt": "2026-12-05T15:10:36.565Z",
+      "draft": {
+        "slug": "ai-rediscovered-nsa-elliptic-curve-attack-2015",
+        "attempts": 1,
+        "landedAt": "2026-12-05T15:10:36.565Z"
+      },
+      "qa": {
+        "passedAt": "2026-12-05T15:10:36.565Z",
+        "informationGainScore": 1485,
         "claimsChecked": 1
       }
     }

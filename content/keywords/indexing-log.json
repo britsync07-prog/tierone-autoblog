@@ -606,5 +606,19 @@
       "status": "error",
       "message": "User does not have sufficient permission for site 'https://exclusivesources.online/'. See also: https://support.google.com/webmasters/answer/2451999."
     }
+  },
+  {
+    "timestamp": "2026-12-05T15:10:49.473Z",
+    "slug": "ai-rediscovered-nsa-elliptic-curve-attack-2015",
+    "postUrl": "https://exclusivesources.online/blog/ai-rediscovered-nsa-elliptic-curve-attack-2015",
+    "sitemapUrl": "https://exclusivesources.online/sitemap.xml",
+    "indexnow": {
+      "status": "submitted",
+      "httpStatus": 200
+    },
+    "gsc": {
+      "status": "error",
+      "message": "User does not have sufficient permission for site 'https://exclusivesources.online/'. See also: https://support.google.com/webmasters/answer/2451999."
+    }
   }
 ]
