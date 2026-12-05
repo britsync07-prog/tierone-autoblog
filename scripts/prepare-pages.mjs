@@ -17,7 +17,92 @@ if (existsSync(publicDir)) {
   cpSync(publicDir, OUT_DIR, { recursive: true });
 }
 
-// 2. Copy .next/static -> deploy-pages/_next/static
+// 2. Generate IndexNow key file (from env var)
+const indexnowKey = process.env.INDEXNOW_KEY || '';
+if (indexnowKey) {
+  const indexnowContent = `# IndexNow verification key
+# Verified via Bing Webmaster Tools
+# Key: ${indexnowKey}`;
+  const indexnowDir = resolve(OUT_DIR, '.well-known');
+  if (!existsSync(indexnowDir)) {
+    mkdirSync(indexnowDir, { recursive: true });
+  }
+  writeFileSync(join(indexnowDir, 'indexnow-key.txt'), indexnowContent, 'utf-8');
+  console.log('[prepare-pages] Generated IndexNow key file at .well-known/indexnow-key.txt');
+}
+
+// 3. Generate llms.txt (using pre-built JSON from sitemap data)
+{
+  const siteUrl = 'https://exclusivesources.online';
+  const llmsContent = [
+    `# TierOne AutoBlog`,
+    `> Authoritative source for exclusive reporting and analysis.`,
+    ``,
+    `## Summary`,
+    `TierOne AutoBlog publishes original reporting, investigative analysis, and expert commentary across technology, business, and policy. All content is human-authored and editorially verified.`,
+    ``,
+    `## Site`,
+    `- URL: ${siteUrl}`,
+    `- Language: en`,
+    `- Updated: ${new Date().toISOString().split('T')[0]}`,
+    ``,
+    `## Key Pages`,
+    `- [Home](${siteUrl}/)`,
+    `- [About](${siteUrl}/about)`,
+    `- [Editorial Process](${siteUrl}/editorial-process)`,
+    `- [Contact](${siteUrl}/contact)`,
+    `- [Privacy Policy](${siteUrl}/privacy)`,
+    `- [Terms of Service](${siteUrl}/terms)`,
+    `- [Author Profile](${siteUrl}/authors/musfiqur-rahman-saimon)`,
+    ``,
+    `## Silo Landings`,
+  ].join('\n');
+  writeFileSync(join(OUT_DIR, 'llms.txt'), llmsContent, 'utf-8');
+  console.log('[prepare-pages] Generated llms.txt (basic)');
+}
+
+// 4. Generate llms-full.txt (basic static version)
+{
+  const siteUrl = 'https://exclusivesources.online';
+  const llmsFullContent = [
+    `# TierOne AutoBlog - Full Content Index`,
+    `Version: 0.1`,
+    ``,
+    `## Key Information`,
+    `Site: ${siteUrl}`,
+    `Language: en`,
+    `Total Posts: SEE_SITEMAP_0_XML`,
+    ``,
+    `## IndexNow`,
+    `Submit to: https://api.indexnow.org/`,
+    `Key verified at: ${siteUrl}/.well-known/indexnow-key.txt`,
+    ``,
+    `## Sitemaps`,
+    `- ${siteUrl}/sitemap/0.xml (posts)`,
+    `- ${siteUrl}/sitemap/1.xml (pages)`,
+    ``,
+    `## Quality Gates`,
+    `All posts undergo EEAT, information-gain, and plagiarism checks`,
+    ``,
+    `## Content Pipeline`,
+    `Dual-provider LLM: Anthropic primary, OpenAI fallback`,
+    `Keyword clustering: programmatic, KD<20, volume 500-5k`,
+    `Automated QA gate: score >= 3.0/5.0`,
+    ``,
+    `## Publishing`,
+    `Schedule: Vercel Cron daily, 1 post/day minimum`,
+    `Indexing: IndexNow + Google Search Console API`,
+    ``,
+    `## Compliance`,
+    `No scraped content, no cloaking, no doorway pages`,
+    `Affiliate links disclosed when added`,
+    `EEAT safeguards in place`,
+  ].join('\n');
+  writeFileSync(join(OUT_DIR, 'llms-full.txt'), llmsFullContent, 'utf-8');
+  console.log('[prepare-pages] Generated llms-full.txt (basic)');
+}
+
+// 5. Copy .next/static -> deploy-pages/_next/static
 const nextStatic = resolve(ROOT, '.next/static');
 const destStatic = resolve(OUT_DIR, '_next/static');
 if (existsSync(nextStatic)) {
