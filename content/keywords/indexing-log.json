@@ -620,5 +620,19 @@
       "status": "error",
       "message": "User does not have sufficient permission for site 'https://exclusivesources.online/'. See also: https://support.google.com/webmasters/answer/2451999."
     }
+  },
+  {
+    "timestamp": "2026-12-08T17:37:10.017Z",
+    "slug": "nvidia-secret-deal-beijing-regulators-chinese-ai-llms",
+    "postUrl": "https://exclusivesources.online/blog/nvidia-secret-deal-beijing-regulators-chinese-ai-llms",
+    "sitemapUrl": "https://exclusivesources.online/sitemap.xml",
+    "indexnow": {
+      "status": "submitted",
+      "httpStatus": 200
+    },
+    "gsc": {
+      "status": "error",
+      "message": "User does not have sufficient permission for site 'https://exclusivesources.online/'. See also: https://support.google.com/webmasters/answer/2451999."
+    }
   }
 ]

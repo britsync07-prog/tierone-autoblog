@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T15:10:48.802Z",
+  "updatedAt": "2026-12-08T17:37:08.712Z",
   "events": [
+    {
+      "id": "25e08989eeb469a0",
+      "title": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "normalizedTitle": "nvidia secret deal beijing regulators helped chinese ai labs catch up",
+      "sourceUrl": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "canonicalDomain": "techcrunch.com",
+      "publishedDate": "2026-12-07T21:23:35.000Z",
+      "coveredAt": "2026-12-08T17:36:57.712Z",
+      "postSlug": "nvidia-secret-deal-beijing-regulators-chinese-ai-llms",
+      "keywords": [
+        "nvidia"
+      ]
+    },
     {
       "id": "98356b0beb3c783e",
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
