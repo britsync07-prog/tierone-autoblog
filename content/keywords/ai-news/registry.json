@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T17:36:57.712Z",
+  "updatedAt": "2026-12-10T21:55:57.061Z",
   "keywords": [
     {
       "id": "anthropic-claude-3-7-sonnet",
@@ -569,6 +569,25 @@
       "qa": {
         "passedAt": "2026-12-08T17:36:57.712Z",
         "informationGainScore": 511,
+        "claimsChecked": 1
+      }
+    },
+    {
+      "id": "nvidia-retain-ownership-ai-cloud",
+      "keyword": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "silo": "ai-news",
+      "stage": "published",
+      "createdAt": "2026-12-10T21:55:57.061Z",
+      "updatedAt": "2026-12-10T21:55:57.061Z",
+      "publishedAt": "2026-12-10T21:55:57.061Z",
+      "draft": {
+        "slug": "nvidia-retain-ownership-ai-cloud-hardware-chip-smuggling",
+        "attempts": 1,
+        "landedAt": "2026-12-10T21:55:57.061Z"
+      },
+      "qa": {
+        "passedAt": "2026-12-10T21:55:57.061Z",
+        "informationGainScore": 651,
         "claimsChecked": 1
       }
     }

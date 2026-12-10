@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T17:37:08.712Z",
+  "updatedAt": "2026-12-10T21:56:08.896Z",
   "events": [
+    {
+      "id": "b9382a098cc3bf6a",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "normalizedTitle": "jensen huang says nvidia will retain ownership ai cloud systems combat chip smuggling",
+      "sourceUrl": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "canonicalDomain": "theverge.com",
+      "publishedDate": "2026-12-10T21:28:16.000Z",
+      "coveredAt": "2026-12-10T21:55:57.061Z",
+      "postSlug": "nvidia-retain-ownership-ai-cloud-hardware-chip-smuggling",
+      "keywords": [
+        "nvidia"
+      ]
+    },
     {
       "id": "25e08989eeb469a0",
       "title": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
