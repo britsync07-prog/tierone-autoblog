@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T21:55:57.061Z",
+  "updatedAt": "2026-12-11T22:49:05.882Z",
   "keywords": [
     {
       "id": "anthropic-claude-3-7-sonnet",
@@ -588,6 +588,25 @@
       "qa": {
         "passedAt": "2026-12-10T21:55:57.061Z",
         "informationGainScore": 651,
+        "claimsChecked": 1
+      }
+    },
+    {
+      "id": "open-source-ai-hacking-spike",
+      "keyword": "Is your son an open source AI hacker?",
+      "silo": "ai-news",
+      "stage": "published",
+      "createdAt": "2026-12-11T22:49:05.882Z",
+      "updatedAt": "2026-12-11T22:49:05.882Z",
+      "publishedAt": "2026-12-11T22:49:05.882Z",
+      "draft": {
+        "slug": "open-source-ai-hacking-spike-alerts-parents-enterprises",
+        "attempts": 1,
+        "landedAt": "2026-12-11T22:49:05.882Z"
+      },
+      "qa": {
+        "passedAt": "2026-12-11T22:49:05.882Z",
+        "informationGainScore": 1679,
         "claimsChecked": 1
       }
     }
