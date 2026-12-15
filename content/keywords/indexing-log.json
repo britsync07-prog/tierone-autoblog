@@ -662,5 +662,19 @@
       "status": "error",
       "message": "User does not have sufficient permission for site 'https://exclusivesources.online/'. See also: https://support.google.com/webmasters/answer/2451999."
     }
+  },
+  {
+    "timestamp": "2026-12-15T00:24:06.821Z",
+    "slug": "deepseek-v4-1-flash-1214-release",
+    "postUrl": "https://exclusivesources.online/blog/deepseek-v4-1-flash-1214-release",
+    "sitemapUrl": "https://exclusivesources.online/sitemap.xml",
+    "indexnow": {
+      "status": "submitted",
+      "httpStatus": 200
+    },
+    "gsc": {
+      "status": "error",
+      "message": "User does not have sufficient permission for site 'https://exclusivesources.online/'. See also: https://support.google.com/webmasters/answer/2451999."
+    }
   }
 ]

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T22:49:05.882Z",
+  "updatedAt": "2026-12-15T00:23:44.246Z",
   "keywords": [
     {
       "id": "anthropic-claude-3-7-sonnet",
@@ -607,6 +607,25 @@
       "qa": {
         "passedAt": "2026-12-11T22:49:05.882Z",
         "informationGainScore": 1679,
+        "claimsChecked": 1
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214",
+      "keyword": "DeepSeek-v4.1-Flash-1214",
+      "silo": "ai-news",
+      "stage": "published",
+      "createdAt": "2026-12-15T00:23:44.246Z",
+      "updatedAt": "2026-12-15T00:23:44.246Z",
+      "publishedAt": "2026-12-15T00:23:44.246Z",
+      "draft": {
+        "slug": "deepseek-v4-1-flash-1214-release",
+        "attempts": 1,
+        "landedAt": "2026-12-15T00:23:44.246Z"
+      },
+      "qa": {
+        "passedAt": "2026-12-15T00:23:44.246Z",
+        "informationGainScore": 2830,
         "claimsChecked": 1
       }
     }
