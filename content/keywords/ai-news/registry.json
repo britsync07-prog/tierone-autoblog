@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T00:23:44.246Z",
+  "updatedAt": "2026-12-16T01:52:05.967Z",
   "keywords": [
     {
       "id": "anthropic-claude-3-7-sonnet",
@@ -626,6 +626,25 @@
       "qa": {
         "passedAt": "2026-12-15T00:23:44.246Z",
         "informationGainScore": 2830,
+        "claimsChecked": 1
+      }
+    },
+    {
+      "id": "go-llm-era-contributions",
+      "keyword": "Go Contributions in the LLM Era",
+      "silo": "ai-news",
+      "stage": "published",
+      "createdAt": "2026-12-16T01:52:05.967Z",
+      "updatedAt": "2026-12-16T01:52:05.967Z",
+      "publishedAt": "2026-12-16T01:52:05.967Z",
+      "draft": {
+        "slug": "go-llm-era-contributions",
+        "attempts": 1,
+        "landedAt": "2026-12-16T01:52:05.967Z"
+      },
+      "qa": {
+        "passedAt": "2026-12-16T01:52:05.967Z",
+        "informationGainScore": 540,
         "claimsChecked": 1
       }
     }

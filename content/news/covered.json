@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T00:24:05.556Z",
+  "updatedAt": "2026-12-16T01:52:15.432Z",
   "events": [
+    {
+      "id": "6dee9d87e9d020e0",
+      "title": "Go Contributions in the LLM Era",
+      "normalizedTitle": "go contributions llm era",
+      "sourceUrl": "https://go.dev/blog/llm-era",
+      "canonicalDomain": "go.dev",
+      "publishedDate": "2026-12-15T14:53:47.000Z",
+      "coveredAt": "2026-12-16T01:52:05.967Z",
+      "postSlug": "go-llm-era-contributions",
+      "keywords": []
+    },
     {
       "id": "289eaaa56b94bb30",
       "title": "DeepSeek-v4.1-Flash-1214",
