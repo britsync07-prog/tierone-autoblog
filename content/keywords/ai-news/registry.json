@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T01:52:05.967Z",
+  "updatedAt": "2026-12-17T12:18:49.086Z",
   "keywords": [
     {
       "id": "anthropic-claude-3-7-sonnet",
@@ -645,6 +645,25 @@
       "qa": {
         "passedAt": "2026-12-16T01:52:05.967Z",
         "informationGainScore": 540,
+        "claimsChecked": 1
+      }
+    },
+    {
+      "id": "google-gemini-titanium-cyber-defense",
+      "keyword": "Gemini Titanium",
+      "silo": "ai-news",
+      "stage": "published",
+      "createdAt": "2026-12-17T12:18:49.086Z",
+      "updatedAt": "2026-12-17T12:18:49.086Z",
+      "publishedAt": "2026-12-17T12:18:49.086Z",
+      "draft": {
+        "slug": "google-gemini-titanium-cyber-defense-model",
+        "attempts": 1,
+        "landedAt": "2026-12-17T12:18:49.086Z"
+      },
+      "qa": {
+        "passedAt": "2026-12-17T12:18:49.086Z",
+        "informationGainScore": 1142,
         "claimsChecked": 1
       }
     }

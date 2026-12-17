@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T01:52:15.432Z",
+  "updatedAt": "2026-12-17T12:19:01.625Z",
   "events": [
+    {
+      "id": "ebba7d7b1d91adf3",
+      "title": "Gemini Titanium",
+      "normalizedTitle": "gemini titanium",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "canonicalDomain": "blog.google",
+      "publishedDate": "2026-12-16T16:03:28.000Z",
+      "coveredAt": "2026-12-17T12:18:49.086Z",
+      "postSlug": "google-gemini-titanium-cyber-defense-model",
+      "keywords": [
+        "gemini"
+      ]
+    },
     {
       "id": "6dee9d87e9d020e0",
       "title": "Go Contributions in the LLM Era",
