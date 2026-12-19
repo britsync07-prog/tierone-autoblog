@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T12:19:01.625Z",
+  "updatedAt": "2026-12-19T11:27:23.334Z",
   "events": [
+    {
+      "id": "d5f66f509930544b",
+      "title": "Gemini Helium",
+      "normalizedTitle": "gemini helium",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "canonicalDomain": "blog.google",
+      "publishedDate": "2026-12-18T16:33:12.000Z",
+      "coveredAt": "2026-12-19T11:27:09.096Z",
+      "postSlug": "google-gemini-helium-model-launch-details",
+      "keywords": [
+        "gemini"
+      ]
+    },
     {
       "id": "ebba7d7b1d91adf3",
       "title": "Gemini Titanium",

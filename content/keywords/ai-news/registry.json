@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T12:18:49.086Z",
+  "updatedAt": "2026-12-19T11:27:09.096Z",
   "keywords": [
     {
       "id": "anthropic-claude-3-7-sonnet",
@@ -664,6 +664,25 @@
       "qa": {
         "passedAt": "2026-12-17T12:18:49.086Z",
         "informationGainScore": 1142,
+        "claimsChecked": 1
+      }
+    },
+    {
+      "id": "google-gemini-helium-model-launch",
+      "keyword": "Gemini Helium",
+      "silo": "ai-news",
+      "stage": "published",
+      "createdAt": "2026-12-19T11:27:09.096Z",
+      "updatedAt": "2026-12-19T11:27:09.096Z",
+      "publishedAt": "2026-12-19T11:27:09.096Z",
+      "draft": {
+        "slug": "google-gemini-helium-model-launch-details",
+        "attempts": 1,
+        "landedAt": "2026-12-19T11:27:09.096Z"
+      },
+      "qa": {
+        "passedAt": "2026-12-19T11:27:09.096Z",
+        "informationGainScore": 1154,
         "claimsChecked": 1
       }
     }

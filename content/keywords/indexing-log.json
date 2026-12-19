@@ -704,5 +704,19 @@
       "status": "error",
       "message": "User does not have sufficient permission for site 'https://exclusivesources.online/'. See also: https://support.google.com/webmasters/answer/2451999."
     }
+  },
+  {
+    "timestamp": "2026-12-19T11:27:24.542Z",
+    "slug": "google-gemini-helium-model-launch-details",
+    "postUrl": "https://exclusivesources.online/blog/google-gemini-helium-model-launch-details",
+    "sitemapUrl": "https://exclusivesources.online/sitemap.xml",
+    "indexnow": {
+      "status": "submitted",
+      "httpStatus": 200
+    },
+    "gsc": {
+      "status": "error",
+      "message": "User does not have sufficient permission for site 'https://exclusivesources.online/'. See also: https://support.google.com/webmasters/answer/2451999."
+    }
   }
 ]
