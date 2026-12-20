@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T11:27:09.096Z",
+  "updatedAt": "2026-12-20T11:35:24.895Z",
   "keywords": [
     {
       "id": "anthropic-claude-3-7-sonnet",
@@ -683,6 +683,25 @@
       "qa": {
         "passedAt": "2026-12-19T11:27:09.096Z",
         "informationGainScore": 1154,
+        "claimsChecked": 1
+      }
+    },
+    {
+      "id": "anthropic-threat-scientific-freedom",
+      "keyword": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "silo": "ai-news",
+      "stage": "published",
+      "createdAt": "2026-12-20T11:35:24.895Z",
+      "updatedAt": "2026-12-20T11:35:24.895Z",
+      "publishedAt": "2026-12-20T11:35:24.895Z",
+      "draft": {
+        "slug": "anthropic-threat-scientific-freedom",
+        "attempts": 1,
+        "landedAt": "2026-12-20T11:35:24.895Z"
+      },
+      "qa": {
+        "passedAt": "2026-12-20T11:35:24.895Z",
+        "informationGainScore": 3826,
         "claimsChecked": 1
       }
     }

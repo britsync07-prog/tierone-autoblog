@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T11:27:23.334Z",
+  "updatedAt": "2026-12-20T11:35:33.403Z",
   "events": [
+    {
+      "id": "5e63ddd64ea6a6dd",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "normalizedTitle": "anthropic becoming one greatest threats scientific freedom",
+      "sourceUrl": "https://twitter.com/mark_k/status/2134189805395120497",
+      "canonicalDomain": "twitter.com",
+      "publishedDate": "2026-12-19T14:06:24.000Z",
+      "coveredAt": "2026-12-20T11:35:24.895Z",
+      "postSlug": "anthropic-threat-scientific-freedom",
+      "keywords": [
+        "anthropic"
+      ]
+    },
     {
       "id": "d5f66f509930544b",
       "title": "Gemini Helium",
