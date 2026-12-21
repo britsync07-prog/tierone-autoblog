@@ -732,5 +732,19 @@
       "status": "error",
       "message": "User does not have sufficient permission for site 'https://exclusivesources.online/'. See also: https://support.google.com/webmasters/answer/2451999."
     }
+  },
+  {
+    "timestamp": "2026-12-21T14:08:27.488Z",
+    "slug": "anthropic-exit-claude-api-shutdown",
+    "postUrl": "https://exclusivesources.online/blog/anthropic-exit-claude-api-shutdown",
+    "sitemapUrl": "https://exclusivesources.online/sitemap.xml",
+    "indexnow": {
+      "status": "submitted",
+      "httpStatus": 200
+    },
+    "gsc": {
+      "status": "error",
+      "message": "User does not have sufficient permission for site 'https://exclusivesources.online/'. See also: https://support.google.com/webmasters/answer/2451999."
+    }
   }
 ]

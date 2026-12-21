@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T11:35:24.895Z",
+  "updatedAt": "2026-12-21T14:08:10.805Z",
   "keywords": [
     {
       "id": "anthropic-claude-3-7-sonnet",
@@ -702,6 +702,25 @@
       "qa": {
         "passedAt": "2026-12-20T11:35:24.895Z",
         "informationGainScore": 3826,
+        "claimsChecked": 1
+      }
+    },
+    {
+      "id": "anthropic-exit-claude-api-shutdown",
+      "keyword": "Goodbye, Anthropic",
+      "silo": "ai-news",
+      "stage": "published",
+      "createdAt": "2026-12-21T14:08:10.805Z",
+      "updatedAt": "2026-12-21T14:08:10.805Z",
+      "publishedAt": "2026-12-21T14:08:10.805Z",
+      "draft": {
+        "slug": "anthropic-exit-claude-api-shutdown",
+        "attempts": 1,
+        "landedAt": "2026-12-21T14:08:10.805Z"
+      },
+      "qa": {
+        "passedAt": "2026-12-21T14:08:10.805Z",
+        "informationGainScore": 2453,
         "claimsChecked": 1
       }
     }

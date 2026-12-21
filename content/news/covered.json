@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T11:35:33.403Z",
+  "updatedAt": "2026-12-21T14:08:26.673Z",
   "events": [
+    {
+      "id": "039676d6b71956bb",
+      "title": "Goodbye, Anthropic",
+      "normalizedTitle": "goodbye anthropic",
+      "sourceUrl": "https://verne.sh/goodbye-anthropic/",
+      "canonicalDomain": "verne.sh",
+      "publishedDate": "2026-12-20T23:50:36.000Z",
+      "coveredAt": "2026-12-21T14:08:10.805Z",
+      "postSlug": "anthropic-exit-claude-api-shutdown",
+      "keywords": [
+        "anthropic"
+      ]
+    },
     {
       "id": "5e63ddd64ea6a6dd",
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
