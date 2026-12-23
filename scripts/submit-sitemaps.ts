@@ -38,7 +38,7 @@ async function main() {
 
   console.log(JSON.stringify({ sitemapUrl, submittedUrls: urlList.length, indexNow, gsc }, null, 2));
 
-  if (!indexNow.success || gsc.status !== 'submitted') {
+  if (!indexNow.success) {
     process.exitCode = 1;
   }
 }
