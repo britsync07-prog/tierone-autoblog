@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T14:08:26.673Z",
+  "updatedAt": "2026-12-24T13:11:16.121Z",
   "events": [
+    {
+      "id": "f284a3a6a56101ec",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "normalizedTitle": "opus passes opus most condescending model",
+      "sourceUrl": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "canonicalDomain": "micjm.com",
+      "publishedDate": "2026-12-23T23:53:32.000Z",
+      "coveredAt": "2026-12-24T13:11:09.225Z",
+      "postSlug": "opus-5-6-condescending-benchmark-leads",
+      "keywords": []
+    },
     {
       "id": "039676d6b71956bb",
       "title": "Goodbye, Anthropic",
