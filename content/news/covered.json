@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T13:11:16.121Z",
+  "updatedAt": "2026-12-25T13:00:10.998Z",
   "events": [
+    {
+      "id": "93c3140a5116ef4f",
+      "title": "Meta's legal exposure for spammy ads isn't going away quickly",
+      "normalizedTitle": "meta legal exposure spammy ads isn going away quickly",
+      "sourceUrl": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+      "canonicalDomain": "blog.ericgoldman.org",
+      "publishedDate": "2026-12-25T01:04:56.000Z",
+      "coveredAt": "2026-12-25T13:00:03.773Z",
+      "postSlug": "meta-legal-exposure-spammy-ads-2026",
+      "keywords": [
+        "meta"
+      ]
+    },
     {
       "id": "f284a3a6a56101ec",
       "title": "Opus 5.6 passes Opus 5.5 as most condescending model",

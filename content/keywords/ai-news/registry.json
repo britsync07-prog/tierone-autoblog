@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T13:11:09.225Z",
+  "updatedAt": "2026-12-25T13:00:03.773Z",
   "keywords": [
     {
       "id": "anthropic-claude-3-7-sonnet",
@@ -740,6 +740,25 @@
       "qa": {
         "passedAt": "2026-12-24T13:11:09.225Z",
         "informationGainScore": 845,
+        "claimsChecked": 1
+      }
+    },
+    {
+      "id": "meta-legal-exposure-spammy-ads",
+      "keyword": "Meta's legal exposure for spammy ads isn't going away quickly",
+      "silo": "ai-news",
+      "stage": "published",
+      "createdAt": "2026-12-25T13:00:03.773Z",
+      "updatedAt": "2026-12-25T13:00:03.773Z",
+      "publishedAt": "2026-12-25T13:00:03.773Z",
+      "draft": {
+        "slug": "meta-legal-exposure-spammy-ads-2026",
+        "attempts": 1,
+        "landedAt": "2026-12-25T13:00:03.773Z"
+      },
+      "qa": {
+        "passedAt": "2026-12-25T13:00:03.773Z",
+        "informationGainScore": 276,
         "claimsChecked": 1
       }
     }
