@@ -774,5 +774,19 @@
       "status": "error",
       "message": "User does not have sufficient permission for site 'https://exclusivesources.online/'. See also: https://support.google.com/webmasters/answer/2451999."
     }
+  },
+  {
+    "timestamp": "2026-12-26T12:22:33.985Z",
+    "slug": "grug-brained-developer-meme-hacker-news-analysis",
+    "postUrl": "https://exclusivesources.online/blog/grug-brained-developer-meme-hacker-news-analysis",
+    "sitemapUrl": "https://exclusivesources.online/sitemap.xml",
+    "indexnow": {
+      "status": "submitted",
+      "httpStatus": 200
+    },
+    "gsc": {
+      "status": "error",
+      "message": "User does not have sufficient permission for site 'https://exclusivesources.online/'. See also: https://support.google.com/webmasters/answer/2451999."
+    }
   }
 ]

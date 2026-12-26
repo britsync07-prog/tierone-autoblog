@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T13:00:10.998Z",
+  "updatedAt": "2026-12-26T12:22:32.701Z",
   "events": [
+    {
+      "id": "8561ce065e3cd2a9",
+      "title": "The Grug Brained Developer (2022)",
+      "normalizedTitle": "grug brained developer 2022",
+      "sourceUrl": "https://grugbrain.dev/",
+      "canonicalDomain": "grugbrain.dev",
+      "publishedDate": "2026-12-25T13:35:44.000Z",
+      "coveredAt": "2026-12-26T12:22:25.377Z",
+      "postSlug": "grug-brained-developer-meme-hacker-news-analysis",
+      "keywords": []
+    },
     {
       "id": "93c3140a5116ef4f",
       "title": "Meta's legal exposure for spammy ads isn't going away quickly",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T13:00:03.773Z",
+  "updatedAt": "2026-12-26T12:22:25.377Z",
   "keywords": [
     {
       "id": "anthropic-claude-3-7-sonnet",
@@ -759,6 +759,25 @@
       "qa": {
         "passedAt": "2026-12-25T13:00:03.773Z",
         "informationGainScore": 276,
+        "claimsChecked": 1
+      }
+    },
+    {
+      "id": "grug-brained-developer-meme-hacker",
+      "keyword": "The Grug Brained Developer (2022)",
+      "silo": "ai-news",
+      "stage": "published",
+      "createdAt": "2026-12-26T12:22:25.377Z",
+      "updatedAt": "2026-12-26T12:22:25.377Z",
+      "publishedAt": "2026-12-26T12:22:25.377Z",
+      "draft": {
+        "slug": "grug-brained-developer-meme-hacker-news-analysis",
+        "attempts": 1,
+        "landedAt": "2026-12-26T12:22:25.377Z"
+      },
+      "qa": {
+        "passedAt": "2026-12-26T12:22:25.377Z",
+        "informationGainScore": 1034,
         "claimsChecked": 1
       }
     }
