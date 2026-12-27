@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T12:22:25.377Z",
+  "updatedAt": "2026-12-27T12:37:02.712Z",
   "keywords": [
     {
       "id": "anthropic-claude-3-7-sonnet",
@@ -778,6 +778,25 @@
       "qa": {
         "passedAt": "2026-12-26T12:22:25.377Z",
         "informationGainScore": 1034,
+        "claimsChecked": 1
+      }
+    },
+    {
+      "id": "frontier-ai-laptop-sized-open",
+      "keyword": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "silo": "ai-news",
+      "stage": "published",
+      "createdAt": "2026-12-27T12:37:02.712Z",
+      "updatedAt": "2026-12-27T12:37:02.712Z",
+      "publishedAt": "2026-12-27T12:37:02.712Z",
+      "draft": {
+        "slug": "frontier-ai-laptop-sized-open-model-11-month-gap",
+        "attempts": 1,
+        "landedAt": "2026-12-27T12:37:02.712Z"
+      },
+      "qa": {
+        "passedAt": "2026-12-27T12:37:02.712Z",
+        "informationGainScore": 1714,
         "claimsChecked": 1
       }
     }

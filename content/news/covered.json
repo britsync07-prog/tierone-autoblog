@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T12:22:32.701Z",
+  "updatedAt": "2026-12-27T12:37:10.243Z",
   "events": [
+    {
+      "id": "45cdc552181d9f31",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "normalizedTitle": "frontier ai arrives laptop sized open models approximately 11 months later",
+      "sourceUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "canonicalDomain": "epoch.ai",
+      "publishedDate": "2026-12-26T16:19:19.000Z",
+      "coveredAt": "2026-12-27T12:37:02.712Z",
+      "postSlug": "frontier-ai-laptop-sized-open-model-11-month-gap",
+      "keywords": []
+    },
     {
       "id": "8561ce065e3cd2a9",
       "title": "The Grug Brained Developer (2022)",
