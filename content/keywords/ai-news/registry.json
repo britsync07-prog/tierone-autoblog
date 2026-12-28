@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T12:37:02.712Z",
+  "updatedAt": "2026-12-28T15:29:48.329Z",
   "keywords": [
     {
       "id": "anthropic-claude-3-7-sonnet",
@@ -797,6 +797,25 @@
       "qa": {
         "passedAt": "2026-12-27T12:37:02.712Z",
         "informationGainScore": 1714,
+        "claimsChecked": 1
+      }
+    },
+    {
+      "id": "anthropic-engineer-trojan-claude-desktop",
+      "keyword": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "silo": "ai-news",
+      "stage": "published",
+      "createdAt": "2026-12-28T15:29:48.329Z",
+      "updatedAt": "2026-12-28T15:29:48.329Z",
+      "publishedAt": "2026-12-28T15:29:48.329Z",
+      "draft": {
+        "slug": "anthropic-engineer-trojan-claude-desktop",
+        "attempts": 1,
+        "landedAt": "2026-12-28T15:29:48.329Z"
+      },
+      "qa": {
+        "passedAt": "2026-12-28T15:29:48.329Z",
+        "informationGainScore": 3194,
         "claimsChecked": 1
       }
     }

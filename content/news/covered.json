@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T12:37:10.243Z",
+  "updatedAt": "2026-12-28T15:30:04.370Z",
   "events": [
+    {
+      "id": "35cba165aeed50bd",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "normalizedTitle": "anthropic engineer confirms putting trojan claude desktop",
+      "sourceUrl": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "canonicalDomain": "twitter.com",
+      "publishedDate": "2026-12-28T02:32:15.000Z",
+      "coveredAt": "2026-12-28T15:29:48.329Z",
+      "postSlug": "anthropic-engineer-trojan-claude-desktop",
+      "keywords": [
+        "anthropic",
+        "claude"
+      ]
+    },
     {
       "id": "45cdc552181d9f31",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
