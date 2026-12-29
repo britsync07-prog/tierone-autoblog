@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T15:29:48.329Z",
+  "updatedAt": "2026-12-29T14:29:14.086Z",
   "keywords": [
     {
       "id": "anthropic-claude-3-7-sonnet",
@@ -816,6 +816,25 @@
       "qa": {
         "passedAt": "2026-12-28T15:29:48.329Z",
         "informationGainScore": 3194,
+        "claimsChecked": 1
+      }
+    },
+    {
+      "id": "claude-desktop-hidden-device-check",
+      "keyword": "Check if Claude Desktop's hidden device check ran on your computer",
+      "silo": "ai-news",
+      "stage": "published",
+      "createdAt": "2026-12-29T14:29:14.086Z",
+      "updatedAt": "2026-12-29T14:29:14.086Z",
+      "publishedAt": "2026-12-29T14:29:14.086Z",
+      "draft": {
+        "slug": "claude-desktop-hidden-device-check-verification",
+        "attempts": 1,
+        "landedAt": "2026-12-29T14:29:14.086Z"
+      },
+      "qa": {
+        "passedAt": "2026-12-29T14:29:14.086Z",
+        "informationGainScore": 1693,
         "claimsChecked": 1
       }
     }
