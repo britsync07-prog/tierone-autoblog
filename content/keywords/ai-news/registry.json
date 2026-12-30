@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T14:29:14.086Z",
+  "updatedAt": "2026-12-30T13:37:21.547Z",
   "keywords": [
     {
       "id": "anthropic-claude-3-7-sonnet",
@@ -835,6 +835,25 @@
       "qa": {
         "passedAt": "2026-12-29T14:29:14.086Z",
         "informationGainScore": 1693,
+        "claimsChecked": 1
+      }
+    },
+    {
+      "id": "anthropic-claude-opus-5-6",
+      "keyword": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "silo": "ai-news",
+      "stage": "published",
+      "createdAt": "2026-12-30T13:37:21.547Z",
+      "updatedAt": "2026-12-30T13:37:21.547Z",
+      "publishedAt": "2026-12-30T13:37:21.547Z",
+      "draft": {
+        "slug": "anthropic-claude-opus-5-6-ethical-sabotage",
+        "attempts": 1,
+        "landedAt": "2026-12-30T13:37:21.547Z"
+      },
+      "qa": {
+        "passedAt": "2026-12-30T13:37:21.547Z",
+        "informationGainScore": 1269,
         "claimsChecked": 1
       }
     }
