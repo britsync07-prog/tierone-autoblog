@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T13:37:35.413Z",
+  "updatedAt": "2026-12-31T13:51:43.533Z",
   "events": [
+    {
+      "id": "d6da1f75ced86206",
+      "title": "Claude Sift Beacon Evidence",
+      "normalizedTitle": "claude sift beacon evidence",
+      "sourceUrl": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "canonicalDomain": "github.com",
+      "publishedDate": "2026-12-31T08:50:46.000Z",
+      "coveredAt": "2026-12-31T13:51:31.597Z",
+      "postSlug": "claude-sift-beacon-evidence-analysis",
+      "keywords": [
+        "claude"
+      ]
+    },
     {
       "id": "c8c4d7fcfaf9b36e",
       "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",

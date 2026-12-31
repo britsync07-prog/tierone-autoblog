@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T13:37:21.547Z",
+  "updatedAt": "2026-12-31T13:51:31.597Z",
   "keywords": [
     {
       "id": "anthropic-claude-3-7-sonnet",
@@ -854,6 +854,25 @@
       "qa": {
         "passedAt": "2026-12-30T13:37:21.547Z",
         "informationGainScore": 1269,
+        "claimsChecked": 1
+      }
+    },
+    {
+      "id": "claude-sift-beacon-evidence-analysis",
+      "keyword": "Claude Sift Beacon Evidence",
+      "silo": "ai-news",
+      "stage": "published",
+      "createdAt": "2026-12-31T13:51:31.597Z",
+      "updatedAt": "2026-12-31T13:51:31.597Z",
+      "publishedAt": "2026-12-31T13:51:31.597Z",
+      "draft": {
+        "slug": "claude-sift-beacon-evidence-analysis",
+        "attempts": 1,
+        "landedAt": "2026-12-31T13:51:31.597Z"
+      },
+      "qa": {
+        "passedAt": "2026-12-31T13:51:31.597Z",
+        "informationGainScore": 1127,
         "claimsChecked": 1
       }
     }
