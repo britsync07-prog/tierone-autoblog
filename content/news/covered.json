@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T13:51:43.533Z",
+  "updatedAt": "2027-01-02T12:58:39.132Z",
   "events": [
+    {
+      "id": "526f43594b8435b9",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "normalizedTitle": "what if bottleneck software demand not supply",
+      "sourceUrl": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "canonicalDomain": "codemanship.wordpress.com",
+      "publishedDate": "2027-01-01T15:43:02.000Z",
+      "coveredAt": "2027-01-02T12:58:24.108Z",
+      "postSlug": "software-demand-bottleneck-shifts-to-hiring",
+      "keywords": []
+    },
     {
       "id": "d6da1f75ced86206",
       "title": "Claude Sift Beacon Evidence",

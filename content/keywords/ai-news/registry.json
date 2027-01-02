@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T13:51:31.597Z",
+  "updatedAt": "2027-01-02T12:58:24.108Z",
   "keywords": [
     {
       "id": "anthropic-claude-3-7-sonnet",
@@ -873,6 +873,25 @@
       "qa": {
         "passedAt": "2026-12-31T13:51:31.597Z",
         "informationGainScore": 1127,
+        "claimsChecked": 1
+      }
+    },
+    {
+      "id": "software-demand-bottleneck-shifts-to",
+      "keyword": "What if the bottleneck is software demand, not supply?",
+      "silo": "ai-news",
+      "stage": "published",
+      "createdAt": "2027-01-02T12:58:24.108Z",
+      "updatedAt": "2027-01-02T12:58:24.108Z",
+      "publishedAt": "2027-01-02T12:58:24.108Z",
+      "draft": {
+        "slug": "software-demand-bottleneck-shifts-to-hiring",
+        "attempts": 1,
+        "landedAt": "2027-01-02T12:58:24.108Z"
+      },
+      "qa": {
+        "passedAt": "2027-01-02T12:58:24.108Z",
+        "informationGainScore": 980,
         "claimsChecked": 1
       }
     }
